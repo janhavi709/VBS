@@ -31,3 +31,25 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local secrets
+secrets/
+
+# Database backups
+/backups/
+*.sql.gz
+*.dump
+*_backup.sql
+
+# Log files
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
